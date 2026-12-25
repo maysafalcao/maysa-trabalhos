@@ -55,3 +55,7 @@ Conferido em 25/12/2026, somente em leitura, priorizando foto reta/de frente de 
 ## Imagens de referência desta pasta
 
 01 a 05 e 13 a 15: Highstil oficial. 06 a 08, 18, 19 e 21: Polo Play oficial. 09 a 12, 16, 17 e 20: Ogochi em varejista (corroboração visual; oficial conferido no Instagram).
+
+## Correção da Maysa — 25/12/2026
+
+O site da Ogochi é muito ruim para referência: é só institucional e não tem peça reta para medir. Para Ogochi, só vale a página oficial no Instagram ou a imagem que a Maysa mandar. Os percentuais deste arquivo são só noção do tamanho do logo e do bordado da roupa, estimativa visual sobre foto, não medida de fábrica. Na dúvida, vale a foto real da peça que a Maysa mandar, ampliada.
