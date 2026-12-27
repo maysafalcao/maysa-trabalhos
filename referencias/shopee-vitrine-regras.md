@@ -35,3 +35,6 @@ Atualizado em 27/12/2026, a pedido da Maysa, para não corrigir todos os dias.
 ## Exemplo aprovado: protetor Hidrabene FPS 70
 - Rótulo do vendedor: Protetor Solar Facial CLAREADOR, FPS 70, UVA + UVB, ARGILA e NIACINAMIDA, amplo espectro, toque seco, rápida absorção, clareia a pele, hidratante, antissinais, antioxidante, hipoalergênico, 50 g.
 - Fala aprovada em direção: gente, olha como ele espalha fácil, bem sedoso, sem deixar a pele oleosa nem branca. É o protetor clareador FPS setenta, com argila e niacinamida, toque seco, rápida absorção, hidratante e hipoalergênico. O link fica na vitrine.
+
+## Unhas da modelo
+- Unhas sempre bem feitas, branquinhas e compridas, como nas cenas aprovadas do protetor e do ventilador, principalmente quando a mão aparece bastante usando o produto.
